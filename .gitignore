@@ -1,0 +1,17 @@
+models/
+*.pt
+*.zip
+videos/
+runs/
+inference_output/
+inference_results/
+inference_results_very_low_conf/
+tracking_output/
+streamlit_output/
+kaggle/
+__pycache__/
+*.pyc
+*.cache
+.env
+.DS_Store
+.vscode/
